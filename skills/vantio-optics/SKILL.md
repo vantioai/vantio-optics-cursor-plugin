@@ -27,4 +27,4 @@ Fence: observe only. No prompts or completions retained.
 
 This plugin reads local `~/.vantio/runs` from Node `vantio run` (`@vantio/cli` wraps fetch and Node http/https) or from Python `shield()` (`vantio-agent-sdk` wraps urllib, and requests/httpx when those libraries are already installed). It does not enforce policy and it does not see curl, raw sockets, or browser paths.
 
-Optics is observe-only metadata. When you need Observe, Enforce, and Control together on enrolled Linux, upgrade to Phantom Engine. When you need governance and evidence at scale, contact Vantio about Vantio Enterprise.
+Optics is observe-only metadata. When you need Observe, Enforce, and Control together on enrolled Linux, Phantom Engine is the product built for that, and its live enforcement is not yet proven. When you need governance and evidence at scale, contact Vantio about Vantio Enterprise.
