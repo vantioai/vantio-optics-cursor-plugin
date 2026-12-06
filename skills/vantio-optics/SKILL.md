@@ -1,17 +1,17 @@
 ---
 name: vantio-optics
-description: Observe AI agent LLM egress with Vantio Optics MCP (Sight Loop). Read-only proofs and host discovery.
+description: Observe AI agent LLM egress with Vantio Optics MCP. Read-only proofs and host discovery.
 ---
 
 # Vantio Optics
 
 Use the `vantio-optics` MCP server (`npx -y @vantio/optics-mcp`).
 
-Optics helps you see. Phantom Engine is runtime protection on enrolled Linux — Observe, Enforce, and Control in one purchase. Enterprise adds governance when you need proof and process on top — talk to sales.
+Optics helps you see. Phantom Engine is the Vantio product built for runtime protection on enrolled Linux. Its live enforcement is not yet proven. Contact Vantio. Enterprise adds governance when you need proof and process on top. Contact Vantio.
 
 ## Tools
 - `optics_list_runs` / `optics_get_run` — local run metadata
-- `optics_prove` — Markdown Sight Loop proof
+- `optics_prove` — Markdown observe proof
 - `optics_discover_local` — hosts from local logs
 - `optics_explain` — privacy fence
 - `optics_upgrade_path` — Optics → Phantom Engine → Enterprise
@@ -27,4 +27,4 @@ Fence: observe only. No prompts or completions retained.
 
 This plugin reads local `~/.vantio/runs` from Node `vantio run` (`@vantio/cli` wraps fetch and Node http/https) or from Python `shield()` (`vantio-agent-sdk` wraps urllib, and requests/httpx when those libraries are already installed). It does not enforce policy and it does not see curl, raw sockets, or browser paths.
 
-Optics is observe-only metadata. When you need Observe, Enforce, and Control together on enrolled Linux, upgrade to Phantom Engine. When you need governance and evidence at scale, talk to sales about Vantio Enterprise.
+Optics is observe-only metadata. Phantom Engine is a separate product, and its live enforcement is not yet proven. When you need governance and evidence at scale, contact Vantio about Vantio Enterprise.
