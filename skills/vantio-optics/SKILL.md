@@ -1,17 +1,17 @@
 ---
 name: vantio-optics
-description: Observe AI agent LLM egress with Vantio Optics MCP (Sight Loop). Read-only proofs and host discovery.
+description: Observe AI agent LLM egress with Vantio Optics MCP. Read-only proofs and host discovery.
 ---
 
 # Vantio Optics
 
 Use the `vantio-optics` MCP server (`npx -y @vantio/optics-mcp`).
 
-Optics helps you see. Phantom Engine is the Vantio product built for runtime protection on enrolled Linux. Its live enforcement is not yet proven. Observe, Enforce, and Control come in one purchase. Contact Vantio. Enterprise adds governance when you need proof and process on top. Contact Vantio.
+Optics helps you see. Phantom Engine is the Vantio product built for runtime protection on enrolled Linux. Its live enforcement is not yet proven. Contact Vantio. Enterprise adds governance when you need proof and process on top. Contact Vantio.
 
 ## Tools
 - `optics_list_runs` / `optics_get_run` — local run metadata
-- `optics_prove` — Markdown Sight Loop proof
+- `optics_prove` — Markdown observe proof
 - `optics_discover_local` — hosts from local logs
 - `optics_explain` — privacy fence
 - `optics_upgrade_path` — Optics → Phantom Engine → Enterprise
