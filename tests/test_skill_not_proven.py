@@ -1,6 +1,6 @@
 """Observe copy must stay not-proven and must not use the retired product name.
 
-Reads skills/vantio-optics/SKILL.md and rules/optics-observe.mdc.
+Reads skills/vantio-optics/SKILL.md, rules/optics-observe.mdc, and README.md.
 """
 
 from __future__ import annotations
@@ -11,17 +11,19 @@ import unittest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SKILL_PATH = ROOT / "skills" / "vantio-optics" / "SKILL.md"
 RULE_PATH = ROOT / "rules" / "optics-observe.mdc"
+README_PATH = ROOT / "README.md"
 
 NOT_PROVEN = "live enforcement is not yet proven"
 ONE_PURCHASE = "observe, enforce, and control come in one purchase"
 SIGHT_LOOP = "sight loop"
 
 
-def copy_problems(skill: str, rule: str) -> list[str]:
+def copy_problems(skill: str, rule: str, readme: str = "") -> list[str]:
     problems: list[str] = []
-    if SIGHT_LOOP in skill.lower():
+    public = skill + "\n" + readme
+    if SIGHT_LOOP in public.lower():
         problems.append("sight-loop")
-    if ONE_PURCHASE in skill.lower():
+    if ONE_PURCHASE in public.lower():
         problems.append("one-purchase")
     if skill.lower().count(NOT_PROVEN) < 2:
         problems.append("skill-not-proven")
@@ -57,9 +59,10 @@ class SkillNotProvenTests(unittest.TestCase):
     def setUp(self) -> None:
         self.skill_text = SKILL_PATH.read_text(encoding="utf-8")
         self.rule_text = RULE_PATH.read_text(encoding="utf-8")
+        self.readme_text = README_PATH.read_text(encoding="utf-8")
 
     def test_skill_and_rule_files_pass(self) -> None:
-        self.assertEqual(copy_problems(self.skill_text, self.rule_text), [])
+        self.assertEqual(copy_problems(self.skill_text, self.rule_text, self.readme_text), [])
 
     def test_good_fixture_passes(self) -> None:
         skill, rule = _good_pair()

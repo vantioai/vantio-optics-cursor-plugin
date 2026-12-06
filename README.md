@@ -2,7 +2,7 @@
 
 Read-only **Vantio Optics** MCP for Cursor and Open Plugins hosts. Optics helps you see where agents go — host, size, process, time — without reading prompts or completions. It does not block, redact, or cap spend.
 
-Vantio AI (Pittsburgh, 2026): Optics helps you see. Phantom Engine is the Vantio product built for runtime protection on enrolled Linux. Its live enforcement is not yet proven. Observe, Enforce, and Control come in one purchase. Contact Vantio. Enterprise adds governance when you need proof and process on top. Contact Vantio.
+Vantio AI (Pittsburgh, 2026): Optics helps you see. Phantom Engine is the Vantio product built for runtime protection on enrolled Linux. Its live enforcement is not yet proven. Contact Vantio. Enterprise adds governance when you need proof and process on top. Contact Vantio.
 
 Homepage: [vantio.ai/optics](https://vantio.ai/optics) · Pricing: [vantio.ai/pricing](https://vantio.ai/pricing)
 
