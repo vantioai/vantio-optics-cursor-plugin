@@ -12,15 +12,19 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 SKILL_PATH = ROOT / "skills" / "vantio-optics" / "SKILL.md"
 RULE_PATH = ROOT / "rules" / "optics-observe.mdc"
 README_PATH = ROOT / "README.md"
+MANIFEST_PATHS = (
+    ROOT / ".cursor-plugin" / "plugin.json",
+    ROOT / ".plugin" / "plugin.json",
+)
 
 NOT_PROVEN = "live enforcement is not yet proven"
 ONE_PURCHASE = "observe, enforce, and control come in one purchase"
 SIGHT_LOOP = "sight loop"
 
 
-def copy_problems(skill: str, rule: str, readme: str = "") -> list[str]:
+def copy_problems(skill: str, rule: str, readme: str = "", manifests: str = "") -> list[str]:
     problems: list[str] = []
-    public = skill + "\n" + readme
+    public = "\n".join((skill, readme, manifests))
     if SIGHT_LOOP in public.lower():
         problems.append("sight-loop")
     if ONE_PURCHASE in public.lower():
@@ -60,9 +64,13 @@ class SkillNotProvenTests(unittest.TestCase):
         self.skill_text = SKILL_PATH.read_text(encoding="utf-8")
         self.rule_text = RULE_PATH.read_text(encoding="utf-8")
         self.readme_text = README_PATH.read_text(encoding="utf-8")
+        self.manifest_text = "\n".join(path.read_text(encoding="utf-8") for path in MANIFEST_PATHS)
 
     def test_skill_and_rule_files_pass(self) -> None:
-        self.assertEqual(copy_problems(self.skill_text, self.rule_text, self.readme_text), [])
+        self.assertEqual(
+            copy_problems(self.skill_text, self.rule_text, self.readme_text, self.manifest_text),
+            [],
+        )
 
     def test_good_fixture_passes(self) -> None:
         skill, rule = _good_pair()
