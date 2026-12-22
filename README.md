@@ -59,15 +59,12 @@ It is not a fit for Smithery’s remote URL flow unless we later ship a hosted g
 
 MIT · Vantio AI, Inc.
 
-## Related: Phantom Engine dry-run MCP (legacy package name)
+## Product ladder
 
-`@vantio/gate-mcp` is a legacy compatibility package for Phantom Engine application-path enforcement dry-run. Gate is not a separate Vantio product or subscription. Evaluate only — not live enforce:
+| Tier | Role |
+|------|------|
+| **Vantio Optics** (this plugin) | Free local observability — `@vantio/optics-mcp` reads `~/.vantio/runs` metadata on your machine. Observe only; not kernel or host enforcement. |
+| **Phantom Engine** | Runtime protection on enrolled Linux — Observe, Enforce, and Control in one purchase. |
+| **Enterprise** | Governance and evidence at scale when you need proof and process on top — talk to sales. |
 
-```json
-{
-  "mcpServers": {
-    "vantio-optics": { "command": "npx", "args": ["-y", "@vantio/optics-mcp"] },
-    "vantio-gate": { "command": "npx", "args": ["-y", "@vantio/gate-mcp"] }
-  }
-}
-```
+Optics product source: [github.com/vantioai/vantio-optics](https://github.com/vantioai/vantio-optics). In the IDE, `optics_upgrade_path` summarizes the same ladder.
